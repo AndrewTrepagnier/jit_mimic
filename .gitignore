@@ -1,0 +1,11 @@
+# Ignore everything
+*
+
+# Except the experimental file
+!JIT/
+!JIT/expiremental.rs
+
+# Also keep git files
+!.gitignore
+!.git/
+
